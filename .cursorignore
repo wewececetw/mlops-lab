@@ -1,0 +1,38 @@
+# IDE / agent cache
+.vs/
+.claude/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ML artifacts
+mlruns/
+mlartifacts/
+.dvc/cache/
+data/raw/
+data/processed/
+
+# Build
+**/bin/
+**/obj/
+**/dist/
+**/build/
+
+# Binary noise
+*.dll
+*.pdb
+*.exe
+*.pkl
+*.joblib
+*.cache
+
+# OS
+.DS_Store

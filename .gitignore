@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ML / experiment
+mlruns/
+mlartifacts/
+*.pkl
+*.joblib
+models/*.pkl
+models/*.joblib
+!models/.gitkeep
+
+# DVC / data (large)
+data/raw/
+data/processed/
+.dvc/cache/
+
+# Go
+bin/
+*.exe
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Docker / CI noise
+*.log
