@@ -13,6 +13,8 @@ htmlcov/
 # ML / experiment
 mlruns/
 mlartifacts/
+mlflow.db
+*.db-journal
 *.pkl
 *.joblib
 models/*.pkl
