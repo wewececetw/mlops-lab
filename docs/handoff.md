@@ -5,7 +5,7 @@
 
 ## 更新時間
 
-2026-12-02
+2026-12-03
 
 ## 學生
 
@@ -21,14 +21,15 @@ Laravel 後端；剛學完 C#／ASP.NET Core；會 Git、Docker、REST。
 
 ## 進度
 
-- **已完成：** 階段 0、1、2；階段 3 題 1～2（mlflow 安裝／log_param·metric；iris 真實 accuracy 入帳）  
-- **進行中：** 階段 3（MLflow）  
-- **下一步：** 階段 3 題 3 — `set_experiment`＋`max_depth` 參數  
+- **已完成：** 階段 0、1、2、3、4（FastAPI：health、joblib 存載、`/predict`、TestClient、422）  
+- **進行中：** 無  
+- **下一步：** 階段 5 題 1 — Docker + GitHub Actions  
 
 ## 今天／本次
 
-- 開階段 3；venv 已裝 mlflow；產出／更新 `src/mlflow_demo.py`  
-- 題 3 已出題、尚未交；約定隔日拚完階段 3（題 3～4，約還 1～2 題）  
+- 完成階段 4；README 階段 4 打勾  
+- 產出：`src/api.py`、`models/iris.joblib`（本機）、`tests/test_api.py`  
+- 新增個人 skill：`explain-with-code`（講碼用片段＋行註）  
 - **平行支線：** `rag-lab`（另對話；勿與本課混題）  
 
 ## 學生卡過、需鞏固
@@ -40,7 +41,9 @@ Laravel 後端；剛學完 C#／ASP.NET Core；會 Git、Docker、REST。
 - 階段 2：曾混淆「拆 train／test 是 split 函式，不是 model」；accuracy=1.0 在小資料不可當真
 - 階段 2：註解／變數名易筆誤（`y` 標成特徵、`X_text`、X 少逗號）
 - 階段 3：`with ...:` 漏冒號；param＝設定、metric＝量到的分數（已點）；`fit` 可在 `with` 外、`log_*` 要在內
+- 階段 3：Mac 無 `python` 指令→用 venv；`log_param`≠自動讀模型、要手動對齊；「對照 run」易講成 max_depth 語意，需對成「設定 vs 分數」
+- 階段 4：相對路徑看 cwd；`predict` 外層 `[]`／`pred[0]`；`BaseModel` 管進來不是管回傳；dict 用鍵取值；pytest 只跑 `test_` 開頭（曾寫成 `tesr_`）；POST 因送 body 不是因要回傳；測試鎖契約不鎖死 `==0`
 
 ## 開場句
 
-先讀本檔。確認是「上 mlops」。下一題從**階段 3 題 3（set_experiment＋max_depth）**開始；一次一題。回「題 N 好了」再檢查問。
+先讀本檔。確認是「上 mlops」。下次開**階段 5（Docker + GitHub Actions）**題 1；一次一題。回「繼續」就開。
