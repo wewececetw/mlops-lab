@@ -3,6 +3,6 @@ description: MLOps 學習契約：課綱順序、一次一題、進度寫 handof
 alwaysApply: true
 ---
 
-課綱順序見 `README.md`（0→7）；**第 7（Go）**須 1–6 全過關才開。
+課綱順序見 `README.md`（0→7）；**第 7**須 1–6 全過才開，內有 7.1–7.7（Go 速成→閘道），不可跳過基礎直上 HTTP。
 細節以 canonical `mlops-teacher`；一次一題、先帶寫法再出題；手機貼碼見 `phone-lesson`。
 進度寫 `docs/handoff.md`；新對話先讀它。對照：Python↔PHP／Laravel，Go↔C#／Laravel。

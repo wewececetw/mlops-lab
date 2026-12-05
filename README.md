@@ -25,13 +25,31 @@
 - [x] **2.** ML 基礎（從零：分類是什麼 → sklearn → split → 指標）≈ 6–7 天  
 - [x] **3.** 實驗追蹤：MLflow ≈ 3–4 天  
 - [x] **4.** 模型服務化：FastAPI ≈ 4–5 天  
-- [ ] **5.** 容器化與 CI：Docker + GitHub Actions ≈ 3–4 天  
-- [ ] **6.** 進階概念（只介紹）：DVC、模型監控、資料漂移 ≈ 1–2 天  
-- [ ] **7.** 加分：Go API 閘道（須 1–6 全過＋有餘力）  
+- [x] **5.** 容器化與 CI：Docker + GitHub Actions ≈ 3–4 天  
+- [x] **6.** 進階概念（只介紹）：DVC、模型監控、資料漂移 ≈ 1–2 天  
+- [ ] **7.** 加分：Go 速成 → API 閘道（須 1–6 全過＋有餘力）  
+
+### 階段 7 子章（對齊 mini-admin：官方順序＋相鄰併章＋專案任務）
+
+> 觀念順序跟 [W3Schools Go](https://www.w3schools.com/go/index.php)（Get Started → Syntax／Output → Variables／Types → Functions → Structs）；HTTP／JSON／`go test` 用官方標準庫補（W3Schools 較薄）。  
+> 對照：**Go ↔ C#／Laravel**（同本課 Python ↔ PHP）。有 C# 底可併章，但**不可跳過 7.1–7.3 直接上 HTTP**。  
+> 本階段不教：goroutine／channel／泛型／完整框架（Gin 等）— 閘道用不到。
+
+| 子章 | 觀念 | 對照來源 | 專案任務（`gateway/`） |
+|---|---|---|---|
+| [x] 7.1 | 環境、`package main`、印出 | Get Started, Syntax, Output | `go version`；Hello `go run` |
+| [ ] 7.2 | 變數、型別、函式 | Variables, Data Types, Functions | 小函式（例如拼 health 字串） |
+| [ ] 7.3 | struct、`error` 回傳 | Structs；error 慣例（對 C# 例外／Result） | 請求／回應的資料形狀 |
+| [ ] 7.4 | `net/http` 伺服器 | 標準庫 HTTP server | `GET /health` 聽 `:8080` |
+| [ ] 7.5 | HTTP client（轉打下游） | 標準庫 `http.Get`／Client | 閘道 → Python `GET /health` |
+| [ ] 7.6 | JSON＋`POST` 轉打推論 | `encoding/json` | 閘道 → Python `POST /predict` |
+| [ ] 7.7 | `go test` 鎖契約 | testing（對 pytest） | 測閘道路由／轉打契約（可 mock／實打本機） |
+
+約 3–5 天（C 節奏、一天一子章可再拆題）；砍範圍時優先保留 7.1→7.6，7.7 可選。
 
 ### 節奏原則（C）
 
-- 優先「能講清楚」勝過趕進度；執行節奏：**一天一階段**（卡住隔日續）
+- 優先「能講清楚」勝過趕進度；執行節奏：**一天一階段**（卡住隔日續；階段 7 改**一天一子章**）
 - 面試金句每階段結束給一句
 - 第 7 階段可砍；1–6 流水線不可砍
 

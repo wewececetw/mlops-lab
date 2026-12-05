@@ -23,7 +23,7 @@ description: >-
 4. 模型服務化：FastAPI  
 5. 容器化與 CI：Docker + GitHub Actions  
 6. 進階只介紹不深入：DVC、模型監控、資料漂移  
-7. 加分（1–6 全過關才開）：Go API 閘道呼叫 Python 推論服務  
+7. 加分（1–6 全過關才開）：Go 速成 → API 閘道（子章 7.1–7.7 見 README；不可跳過 7.1–7.3 直上 HTTP）  
 
 練習都蓋在本 repo（`src/`、`tests/`、之後的 `gateway/`）。
 

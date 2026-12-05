@@ -5,7 +5,7 @@
 
 ## 更新時間
 
-2026-12-03
+2026-12-05
 
 ## 學生
 
@@ -21,15 +21,14 @@ Laravel 後端；剛學完 C#／ASP.NET Core；會 Git、Docker、REST。
 
 ## 進度
 
-- **已完成：** 階段 0、1、2、3、4（FastAPI：health、joblib 存載、`/predict`、TestClient、422）  
-- **進行中：** 無  
-- **下一步：** 階段 5 題 1 — Docker + GitHub Actions  
+- **已完成：** 階段 0–6；階段 7.1（Hello／`package main`）  
+- **進行中：** 階段 7.2（變數／型別／函式）  
+- **下一步：** 7.2 題 1  
 
 ## 今天／本次
 
-- 完成階段 4；README 階段 4 打勾  
-- 產出：`src/api.py`、`models/iris.joblib`（本機）、`tests/test_api.py`  
-- 新增個人 skill：`explain-with-code`（講碼用片段＋行註）  
+- 7.1 過關：入口＝`package main`＋`func main`；`import`＝登記要用的套件  
+- 檢查修正：沒 import 是「沒登記工具箱」，不是「沒命名」  
 - **平行支線：** `rag-lab`（另對話；勿與本課混題）  
 
 ## 學生卡過、需鞏固
@@ -43,7 +42,9 @@ Laravel 後端；剛學完 C#／ASP.NET Core；會 Git、Docker、REST。
 - 階段 3：`with ...:` 漏冒號；param＝設定、metric＝量到的分數（已點）；`fit` 可在 `with` 外、`log_*` 要在內
 - 階段 3：Mac 無 `python` 指令→用 venv；`log_param`≠自動讀模型、要手動對齊；「對照 run」易講成 max_depth 語意，需對成「設定 vs 分數」
 - 階段 4：相對路徑看 cwd；`predict` 外層 `[]`／`pred[0]`；`BaseModel` 管進來不是管回傳；dict 用鍵取值；pytest 只跑 `test_` 開頭（曾寫成 `tesr_`）；POST 因送 body 不是因要回傳；測試鎖契約不鎖死 `==0`
+- 階段 5：Dockerfile 曾只留骨架沒補 COPY／CMD；`-p` 左本機右容器易講反；CI 的 `PYTHONPATH` 只設 `src` 會弄垮 `from src.api`
+- 階段 6：概念題易因比喻換太勤而糊；漂移曾以為「只限低階模型」（已點：高階也會）
 
 ## 開場句
 
-先讀本檔。確認是「上 mlops」。下次開**階段 5（Docker + GitHub Actions）**題 1；一次一題。回「繼續」就開。
+先讀本檔。確認是「上 mlops」。階段 7 進行中：**7.2**（變數／函式）。回「繼續」接題；勿跳 HTTP。
