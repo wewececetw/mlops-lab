@@ -7,7 +7,7 @@ description: >-
 
 # Repo 機敏／個資衛生
 
-**本課副本。** 改規則以 `tutor-skill-kit`／個人 `~/.cursor/skills/repo-secret-hygiene` 為準，改完再同步回這裡。
+**本課副本。** Canonical：`wewececetw/dotfiles` `skills/common/repo-secret-hygiene`（三台 `./install.sh`）。
 
 ## 絕對不要進 git
 
